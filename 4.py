@@ -5,7 +5,7 @@ import os
 def get_num():
     while True:
         try:
-            n = int(input("Введите натуральное число N: ").strip())
+            n = int(input("Введите натуральное число N: "))
             if n <= 0:
                 print("Ошибка: число должно быть положительным. Попробуйте снова.")
                 continue
@@ -16,7 +16,7 @@ def get_num():
 
 def get_text_file():
     while True:
-        filename = input("Введите имя файла с текстом: ").strip()
+        filename = input("Введите имя файла с текстом: ")
         if not filename.endswith(".txt"):
             print("Файл должен иметь расширение .txt")
             continue
@@ -29,7 +29,7 @@ def get_text_file():
 
 
 def read_text(filename: str):
-    with open(filename, "r", encoding="utf-8") as f:
+    with open(filename, "r") as f:
         return f.read()
   
 
