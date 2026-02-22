@@ -5,6 +5,11 @@ def get_birthday_date():
         try: 
             date = input('Введите дату своего рождения в формате ДД.ММ.ГГГГ: ')
             birthday = datetime.strptime(date, '%d.%m.%Y')
+
+            if birthday > datetime.now():
+                print("Дата рождения не может быть в будущем")
+                continue
+
             return birthday
         except ValueError:
             print('Неверный формат даты! Введите в формате ДД.ММ.ГГГГ')
